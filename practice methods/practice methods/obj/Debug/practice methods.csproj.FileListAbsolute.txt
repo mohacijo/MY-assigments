@@ -1,0 +1,10 @@
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\bin\Debug\practice methods.exe.config
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\bin\Debug\practice methods.exe
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\bin\Debug\practice methods.pdb
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice methods.csproj.AssemblyReference.cache
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice_methods.Form1.resources
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice_methods.Properties.Resources.resources
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice methods.csproj.GenerateResource.cache
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice methods.csproj.CoreCompileInputs.cache
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice methods.exe
+C:\Users\DELL\OneDrive\Desktop\practice methods\practice methods\obj\Debug\practice methods.pdb
